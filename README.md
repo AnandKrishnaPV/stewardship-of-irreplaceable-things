@@ -19,5 +19,9 @@ A quantitative underwriting and Solvency II capital study for a **£185M Lloyd's
 - **XoL Capital Relief:** A 3-layer XoL tower above £5M reduces Solvency II SCR by **94.1%–95.4%** (Net SCR **£2.13M–£2.24M**).
 - **Euler Co-TVaR Concentration:** Coachbuilt Classic Motorcars (**29.4%**), Mayfair Horology (**28.9%**), and Belgravia Fine Art (**21.3%**) drive **~80%** of 99.5% tail capital.
 
-## Notebook
-Open [`lloyds_specie_underwriting_engine.ipynb`](lloyds_specie_underwriting_engine.ipynb) to inspect the full derivations, simulations, and 4-panel underwriting study.
+## Notebook & Project Report
+- **Full Project Report:** [`REPORT.md`](REPORT.md) (with methodology, tables, and conclusions)
+- **Interactive Notebook:** [`lloyds_specie_underwriting_engine.ipynb`](lloyds_specie_underwriting_engine.ipynb)
+- **Landscape Plates (300 DPI):** [`figures/plate_1_evt_calibration.png`](figures/plate_1_evt_calibration.png) · [`figures/plate_2_underwriting_dashboard.png`](figures/plate_2_underwriting_dashboard.png)
+
+![Plate II — Capital & Tail-Risk Study](figures/plate_2_underwriting_dashboard.png)
